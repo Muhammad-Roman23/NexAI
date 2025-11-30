@@ -1,0 +1,31 @@
+/* src/globals.css */
+@import "tailwindcss";
+
+:root {
+  --bg: #0F0F1A;
+  --text: #E2E8F0;
+  --accent: #6A5ACD;
+  --highlight: #A78BFA;
+  --neon: #4ADE80;
+  --cyan: #06b6d4;
+}
+
+* {  box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; }
+
+.text-glow { text-shadow: 0 0 40px rgba(106, 90, 205, 0.6); }
+.glow-purple { box-shadow: 0 0 80px rgba(106, 90, 205, 0.4); }
+.glow-cyan { box-shadow: 0 0 80px rgba(6, 182, 212, 0.5); }
+
+.gradient-text {
+  background: linear-gradient(to right, #A78BFA, #6A5ACD, #4ADE80);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  background-size: 200%;
+  animation: gradient 8s linear infinite;
+}
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
